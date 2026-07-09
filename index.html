@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FP&A AI Tools — Modular Launchpad</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+  <link rel="stylesheet" href="./assets/shared.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon"><i class="ti ti-chart-dots"></i></div>
+        <div>
+          <div class="logo-title">FP&A AI Tools</div>
+          <div class="logo-sub">Modular GitHub Pages architecture</div>
+        </div>
+      </div>
+      <div id="sidebar-nav"></div>
+      <div class="sidebar-footer">Home shell only. Each tool now has its own folder, manifest, and migration workspace.</div>
+    </aside>
+    <main class="main">
+      <section class="hero">
+        <div class="eyebrow">Launchpad shell</div>
+        <h1>One homepage. One folder per tool.</h1>
+        <p>This repo is restructured so future changes happen inside each tool’s folder instead of inside one giant <code>index.html</code>. The home page only renders navigation, status, and ownership. The current monolith is preserved in <code>/legacy/</code> so nothing is lost while you migrate.</p>
+        <div class="hero-grid">
+          <div class="panel">
+            <div class="panel-title">Architecture principles</div>
+            <div class="note-list">
+              <div class="note-item"><strong>Stable shell:</strong> keep the launchpad lightweight and rarely edited.</div>
+              <div class="note-item"><strong>Per-tool ownership:</strong> each tool gets its own folder, entry page, manifest, and future JS/CSS.</div>
+              <div class="note-item"><strong>Safe migration:</strong> use legacy mode while moving logic out of the monolith gradually.</div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-title">Repo snapshot</div>
+            <div class="arch-grid">
+              <div class="mini-stat"><strong id="tool-count">6</strong><span>tool folders</span></div>
+              <div class="mini-stat"><strong id="folder-count">8</strong><span>major folders/filesets</span></div>
+              <div class="mini-stat"><strong id="state-count">5</strong><span>legacy-backed tools</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="content" id="tool-groups"></div>
+    </main>
+  </div>
+  <script src="./assets/launchpad.js"></script>
+</body>
+</html>

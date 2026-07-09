@@ -1,0 +1,139 @@
+[
+  {
+    "id": "aghr",
+    "name": "Active Global Headcount Report",
+    "section": "Claude Projects",
+    "platform": "claude",
+    "tag": "Report Generator \u00b7 Headcount",
+    "tagIcon": "ti-users",
+    "path": "./aghr/",
+    "legacyToolId": "aghr",
+    "status": "migration-ready",
+    "desc": "Monthly Workday extract generator. This folder becomes the long-term home for the AGHR app.",
+    "files": [
+      "AGHRMmmYY.xlsx \u2014 Workday extract"
+    ],
+    "outputs": [
+      "Interactive HTML report"
+    ],
+    "notes": [
+      "Current working implementation remains available in legacy mode.",
+      "Recommended next migration: extract parser, report builder, and shared chart utilities into this folder."
+    ]
+  },
+  {
+    "id": "araging",
+    "name": "A/R Aging Report",
+    "section": "Claude Projects",
+    "platform": "claude",
+    "tag": "Report Generator \u00b7 Finance",
+    "tagIcon": "ti-clock-dollar",
+    "path": "./ar-aging-report/",
+    "legacyToolId": "araging",
+    "status": "migration-ready",
+    "desc": "Two-file NetSuite aging generator. This folder isolates the report logic from the launchpad shell.",
+    "files": [
+      "Current month-end export",
+      "Prior month-end export"
+    ],
+    "outputs": [
+      "Self-contained HTML report"
+    ],
+    "notes": [
+      "Current working implementation remains available in legacy mode.",
+      "Move the parser, variance logic, and export utilities here next."
+    ]
+  },
+  {
+    "id": "pizarra",
+    "name": "BvA Dashboard",
+    "section": "Glean",
+    "platform": "glean",
+    "tag": "Glean \u00b7 FP&A",
+    "tagIcon": "ti-layout-dashboard",
+    "path": "./bva-dashboard/",
+    "legacyToolId": "pizarra",
+    "status": "migration-ready",
+    "desc": "Budget vs Actual dashboard launcher. This folder can evolve into a browser-first version or stay as a Glean entrypoint page.",
+    "files": [
+      "4 Excel files per run"
+    ],
+    "outputs": [
+      "One final HTML BvA Dashboard"
+    ],
+    "notes": [
+      "Current implementation is a launcher into Glean chats by business unit.",
+      "Good candidate for a future browser-native rewrite separate from the home page."
+    ]
+  },
+  {
+    "id": "hcactuals",
+    "name": "Total HC Actuals by Function",
+    "section": "Claude Projects",
+    "platform": "claude",
+    "tag": "Report Generator \u00b7 Headcount",
+    "tagIcon": "ti-table",
+    "path": "./hc-actuals-by-function/",
+    "legacyToolId": "hcactuals",
+    "status": "migration-priority",
+    "desc": "Headcount by function generator. This should be migrated first after OPEX because its workbook parser and table logic are complex.",
+    "files": [
+      "HC_Actuals_by_function_MmmYY.xlsx",
+      "HC_Actuals_by function_MmmYY.xlsx"
+    ],
+    "outputs": [
+      "Self-contained HTML report"
+    ],
+    "notes": [
+      "Current implementation remains available in legacy mode while you stabilize the parser.",
+      "This folder is the right place to split parser, mapping logic, and report renderer into separate files."
+    ]
+  },
+  {
+    "id": "opex",
+    "name": "OPEX Review Board",
+    "section": "Custom",
+    "platform": "custom",
+    "tag": "Custom \u00b7 Month-End Close",
+    "tagIcon": "ti-table",
+    "path": "./opex-review-board/",
+    "legacyToolId": null,
+    "status": "standalone",
+    "desc": "Standalone browser-based OPEX review board. This folder is already the right target architecture for a dedicated app.",
+    "files": [
+      "OPEX Input workbook",
+      "GL Transaction Summary workbook"
+    ],
+    "outputs": [
+      "Interactive OPEX Review Board",
+      "Reclass export"
+    ],
+    "notes": [
+      "This tool already wants to live as its own standalone app.",
+      "Drop the current working OPEX app code directly into this folder and keep the launchpad as navigation only."
+    ]
+  },
+  {
+    "id": "sbc",
+    "name": "SBC Cost Center Feed",
+    "section": "Claude Projects",
+    "platform": "claude",
+    "tag": "Report Generator \u00b7 Finance",
+    "tagIcon": "ti-coin",
+    "path": "./sbc-cost-center-feed/",
+    "legacyToolId": "sbc",
+    "status": "migration-ready",
+    "desc": "Quarterly SBC feed generator. This folder is the long-term home for the mapping UI and CSV export logic.",
+    "files": [
+      "Up to 8 SBC_QX_YYYY_Forecast.xlsx files"
+    ],
+    "outputs": [
+      "CSV feed per quarter",
+      "Consolidated CSV feed"
+    ],
+    "notes": [
+      "Current working implementation remains available in legacy mode.",
+      "Best next step is extracting mapping state, parser, and CSV builders into this folder."
+    ]
+  }
+]
